@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Página no encontrada · Échele Mano</title>
+    <meta
+      name="description"
+      content="Cómo eliminar tu cuenta de Échele Mano y qué datos se borran."
+    />
+    <meta
+      property="og:description"
+      content="Cómo eliminar tu cuenta de Échele Mano y qué datos se borran."
+    />
+    <meta name="theme-color" content="#059669" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="stylesheet" href="/estilos.css" />
+  </head>
+  <body>
+    <header class="encabezado" id="encabezado">
+      <div class="contenedor">
+        <a class="marca" href="/" aria-label="Échele Mano, inicio">
+          <img src="/logo.png" alt="" width="36" height="36" />
+          <span>échele mano<b>.</b></span>
+        </a>
+        <nav class="menu" aria-label="Secciones">
+          <a href="/#como-funciona">¿Cómo funciona?</a>
+          <a href="/#servicios">Servicios</a>
+          <a href="/#trabajadores">Trabajadores</a>
+          <a href="/#preguntas">Preguntas</a>
+          <a class="menu-boton" href="/#contacto">Quiero probarla</a>
+        </nav>
+        <button
+          type="button"
+          class="menu-abrir"
+          aria-label="Abrir el menú"
+          aria-expanded="false"
+          aria-controls="menu-movil"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="menu-movil" id="menu-movil" aria-label="Menú" hidden>
+        <div class="contenedor">
+          <a href="/#como-funciona">¿Cómo funciona?</a>
+          <a href="/#servicios">Servicios</a>
+          <a href="/#trabajadores">Trabajadores</a>
+          <a href="/#preguntas">Preguntas</a>
+          <a href="/#contacto">Contacto</a>
+          <a class="menu-movil-boton" href="/#contacto">Quiero probarla</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="documento">
+      <div class="contenedor">
+        <h1>Esta página no existe</h1>
+        <p>Puede que el enlace esté mal escrito o que la página se haya movido.</p>
+        <p><a class="boton principal" href="/">Ir al inicio de Échele Mano</a></p>
+      </div>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <div class="pie-rejilla">
+          <div class="pie-marca">
+            <a class="marca" href="/" aria-label="Échele Mano, inicio">
+              <img src="/logo.png" alt="" width="36" height="36" />
+              <span>échele mano<b>.</b></span>
+            </a>
+            <p>
+              Toderos de confianza en Armenia y el Quindío: plomeros, electricistas, pintores,
+              cuidadores y más, con pago protegido.
+            </p>
+            <a class="pie-correo" href="mailto:contacto@echelemano.com">contacto@echelemano.com</a>
+          </div>
+          <nav class="pie-columna" aria-label="Échele Mano">
+            <h2>Échele Mano</h2>
+            <a href="/#como-funciona">¿Cómo funciona?</a>
+            <a href="/#servicios">Servicios</a>
+            <a href="/#trabajadores">Trabajadores</a>
+            <a href="/#preguntas">Preguntas frecuentes</a>
+            <a href="/#contacto">Contacto</a>
+          </nav>
+          <nav class="pie-columna" aria-label="Legal">
+            <h2>Legal</h2>
+            <a href="/terminos.html">Términos y condiciones</a>
+            <a href="/privacidad.html">Privacidad</a>
+            <a href="/eliminar-cuenta.html">Eliminar cuenta</a>
+          </nav>
+          <div class="pie-columna">
+            <h2>Dónde estamos</h2>
+            <p>
+              Armenia, Buenavista, Calarcá, Circasia, Córdoba, Filandia, Génova, La Tebaida,
+              Montenegro, Pijao, Quimbaya y Salento.
+            </p>
+          </div>
+        </div>
+        <div class="pie-final">
+          <span>© 2026 Todero S.A.S. · NIT 902.136.713-1</span>
+          <span>Échele Mano · Expertos de confianza para cada trabajo</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var boton = document.querySelector('.menu-abrir');
+        var menu = document.getElementById('menu-movil');
+        if (!boton || !menu) return;
+        function cerrar() {
+          menu.hidden = true;
+          boton.setAttribute('aria-expanded', 'false');
+          boton.setAttribute('aria-label', 'Abrir el menú');
+        }
+        boton.addEventListener('click', function () {
+          var abrir = menu.hidden;
+          menu.hidden = !abrir;
+          boton.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+          boton.setAttribute('aria-label', abrir ? 'Cerrar el menú' : 'Abrir el menú');
+        });
+        menu.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') cerrar();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') cerrar();
+        });
+      })();
+    </script>
+    <script src="/ocultar-externos.js"></script>
+  </body>
+</html>

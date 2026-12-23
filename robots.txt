@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://echelemano.com/sitemap.xml
