@@ -47,6 +47,9 @@
   });
   actualizarRol();
 
+  form.addEventListener('input', function () {
+    error.hidden = true;
+  });
   function mostrarError(texto, campo) {
     error.textContent = texto;
     error.hidden = false;
